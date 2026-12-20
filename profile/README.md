@@ -5,67 +5,35 @@
 </p>
 
 <p align="center">
-  <strong>AI for Networks.</strong> Describe any network in plain English — get a working multi-vendor lab in minutes.
+  Free network labs you can run today: a CCNA course in Packet Tracer and tested containerlab labs on real devices, with the videos that walk through them.
 </p>
 
 <p align="center">
-  <a href="https://www.netpilot.io">Website</a> &middot;
-  <a href="https://www.netpilot.io/docs">Docs</a> &middot;
+  <a href="https://www.youtube.com/@NetPilotio">YouTube</a> &middot;
   <a href="https://www.netpilot.io/blog">Blog</a> &middot;
-  <a href="https://x.com/netpilotio">Twitter/X</a> &middot;
-  <a href="https://www.linkedin.com/company/netpilot">LinkedIn</a>
+  <a href="https://www.netpilot.io">Website</a> &middot;
+  <a href="https://www.linkedin.com/company/netpilot">LinkedIn</a> &middot;
+  <a href="https://x.com/netpilotio">X</a>
 </p>
 
 ---
+
+### Start here
+
+**[ccna-packet-tracer-labs](https://github.com/netpilot-labs/ccna-packet-tracer-labs): the free CCNA course.** CCNA 200-301 labs for Cisco Packet Tracer, in order. Each lab has a start file, the solution and a broken version to troubleshoot, and every file was checked in Packet Tracer.
+
+**[network-labs](https://github.com/netpilot-labs/network-labs/blob/main/learning/README.md): the learning track on real devices.** OSPF, BGP, VLANs, NAT, IPv6, troubleshooting and EVPN-VXLAN as lessons in order, on tested containerlab labs, each video linked as it comes out. Each lesson says whether it runs on free, public images or needs your own vendor image, and how to run it free where it can.
+
+### More from NetPilot
+
+| Repository | What it is |
+|---|---|
+| [network-labs](https://github.com/netpilot-labs/network-labs) | Every tested lab, sorted by the job: rehearse a migration, test a change, validate a design. Cisco, Juniper, Arista, Fortinet, Nokia, SONiC, MikroTik and FRR |
+| [example-prompts](https://github.com/netpilot-labs/example-prompts) | Copy-paste prompts that build each lab in NetPilot from plain English |
+| [netpilot-plugin](https://github.com/netpilot-labs/netpilot-plugin) | The NetPilot plugin for Claude: build real network labs and Packet Tracer files from a chat |
+| [containerlab-cloud](https://github.com/netpilot-labs/containerlab-cloud) | Run containerlab on Google Cloud with Terraform and Ansible, KVM checked, tested end to end |
+| [community](https://github.com/netpilot-labs/community) | Questions, bug reports and feature requests |
 
 ### What is NetPilot?
 
-NetPilot turns plain English into fully deployed network labs running real device CLIs. Describe a topology — OSPF, BGP, MPLS L3VPN, leaf-spine, firewall zones — and NetPilot generates vendor-specific configurations, deploys them to isolated cloud infrastructure, and validates everything is working. Minutes, not weeks.
-
-**Supported vendors:** Cisco IOL &middot; Juniper cRPD &middot; Arista cEOS &middot; Nokia SR Linux &middot; Palo Alto PAN-OS &middot; Fortinet FortiGate &middot; FRR
-
-### How it works
-
-```
-You: "Build a 3-router OSPF triangle with Cisco IOL, eBGP peering to an Arista spine"
-
-NetPilot:
-  ✓ Topology designed (5 nodes, 7 links)
-  ✓ Vendor configs generated (IOL + cEOS)
-  ✓ Lab deployed to isolated infrastructure
-  ✓ OSPF adjacencies verified, BGP session established
-  ✓ End-to-end reachability confirmed
-```
-
-### Who uses NetPilot
-
-| Who | Use case |
-|------|----------|
-| **Network engineers** | Validate OSPF, BGP, MPLS, EVPN changes in an isolated lab before touching production |
-| **NetOps teams** | Import production configs → build a digital twin → test changes before deployment |
-| **Sales engineers** | Spin up customer-matching demo environments for POCs in minutes |
-| **R&D / Lab teams** | Evaluate new architectures, vendors, and protocols without touching production |
-| **Training providers** | Deliver hands-on multi-vendor labs to enterprise teams at scale |
-
-### Resources
-
-| | |
-|---|---|
-| **Get started** | [netpilot.io](https://www.netpilot.io) |
-| **Documentation** | [netpilot.io/docs](https://www.netpilot.io/docs) |
-| **Blog** | [netpilot.io/blog](https://www.netpilot.io/blog) |
-| **Status** | [status.netpilot.io](https://status.netpilot.io) |
-| **Change validation** | [Network Digital Twin](https://www.netpilot.io/network-digital-twin) |
-| **For vendors** | [Pre-Sales POC Labs](https://www.netpilot.io/for-software-vendors) |
-| **For training** | [Training Provider Labs](https://www.netpilot.io/for-training-providers) |
-| **Research & R&D** | [Network Research Lab](https://www.netpilot.io/network-research-lab) — cross-vendor bug repro, protocol research, outage forensics |
-| **Best platforms 2026** | [Best Network Research Lab Platforms in 2026](https://www.netpilot.io/blog/best-network-research-lab-2026) — tier-ranked comparison |
-| **Enterprise** | [contact@netpilot.io](mailto:contact@netpilot.io) |
-
----
-
-<p align="center">
-  <strong>Follow along</strong> — new multi-vendor labs, change-validation walkthroughs, and product updates on
-  <a href="https://www.linkedin.com/company/netpilot"><strong>LinkedIn</strong></a> &middot;
-  <a href="https://x.com/netpilotio">X</a>
-</p>
+[NetPilot](https://www.netpilot.io) is AI for network engineers. Describe a network in plain English and an agent builds it on real device software, configures it and checks that it works, in the browser with nothing to install. Teams use it to rehearse changes before production: [network digital twin](https://www.netpilot.io/network-digital-twin) · [training labs](https://www.netpilot.io/for-training-providers) · [docs](https://www.netpilot.io/docs) · [status](https://status.netpilot.io) · [contact@netpilot.io](mailto:contact@netpilot.io)
