@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>NetPilot is AI for enterprise network engineering: it builds a real multi-vendor lab of your network, so your team can test changes, migrations and new designs before they reach production.</b>
+  <b>NetPilot is AI for network engineers: describe a network and it builds it as a real multi-vendor lab, so you can test a change or migration, validate a design, troubleshoot a fault or learn a new vendor.</b>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ---
 
-### What teams use it for
+### What engineers use it for
 
 | | |
 |---|---|
